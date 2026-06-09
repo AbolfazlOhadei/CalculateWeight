@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\bin\Debug\CalculateWeight.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\bin\Debug\CalculateWeight.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\bin\Debug\CalculateWeight.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\obj\Debug\CalculateWeight.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\obj\Debug\CalculateWeight.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\obj\Debug\CalculateWeight.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\obj\Debug\CalculateWeight.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CalculateWeight\CalculateWeight\obj\Debug\CalculateWeight.pdb
